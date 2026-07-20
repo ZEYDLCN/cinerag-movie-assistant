@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+chromadb
+rank-bm25
+groq
+python-dotenv
+gradio
+fastapi
+uvicorn
+joblib

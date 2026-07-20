@@ -1,0 +1,6 @@
+query,expected,hit,rank,retrieved_top1
+a vampire count from Transylvania preys on victims,Dracula,True,2.0,Vampire Hunter D
+a giant lizard monster destroys Tokyo,Godzilla vs. Mechagodzilla,True,2.0,The Brain That Wouldn't Die
+a scientist creates a monster from dead body parts,The Son of Frankenstein,False,,Jaani Dushman
+a ship sinks after hitting an iceberg,Titanic,True,3.0,Poseidon
+a detective solves mysteries with logical deduction,Sherlock Holmes Faces Death,False,,The Hidden Eye
